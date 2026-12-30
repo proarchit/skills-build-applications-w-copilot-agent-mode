@@ -47,3 +47,7 @@ Record the commands you run and what each failure means.
 - Frontend command: `npm test --prefix octofit-tracker/frontend`
 - Backend build command: `npm run build --prefix octofit-tracker/backend`
 - Frontend build command: `npm run build --prefix octofit-tracker/frontend`
+
+## Final integration verification
+
+Before merge, verify the data, API, and presentation contracts together: run both backend contract suites and the frontend suite, build both applications, seed MongoDB, start the API and Vite app, and inspect all four routes. The final evidence should also include a visible error path and confirm that the API remains reachable through the Vite `/api` proxy.
